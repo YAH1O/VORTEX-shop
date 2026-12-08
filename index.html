@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VORTEX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">VORTEX<span>.</span></div>
+  <nav>
+    <a href="#home">BOSH SAHIFA</a>
+    <a href="#products">MAHSULOTLAR</a>
+    <a href="#complaint">SHIKOYAT</a>
+  </nav>
+  <button id="adminButton" class="admin-btn">ADMIN</button>
+</header>
+
+<section class="hero" id="home">
+  <p class="tag">VORTEX GAMING STORE</p>
+  <h1>LEVEL UP<br><span>YOUR GAME.</span></h1>
+  <p>Gaming jihozlari uchun eng yaxshi manzil.</p>
+  <a href="#products" class="main-btn">XARID QILISH</a>
+</section>
+
+<section class="products" id="products">
+  <h2>MAHSULOTLAR</h2>
+  <div id="productList" class="product-list">
+    <p>Mahsulotlar hozircha mavjud emas.</p>
+  </div>
+</section>
+
+<section class="complaint" id="complaint">
+  <h2>SHIKOYAT YUBORISH</h2>
+  <form id="complaintForm">
+    <input id="complaintName" placeholder="Ismingiz" required>
+    <textarea id="complaintText" placeholder="Shikoyatingizni yozing..." required></textarea>
+    <button type="submit">YUBORISH</button>
+  </form>
+  <p id="complaintMessage"></p>
+</section>
+
+<div id="loginModal" class="modal">
+  <div class="modal-box">
+    <button id="closeModal" class="close">×</button>
+    <p class="tag">VORTEX CONTROL PANEL</p>
+    <h2>ADMIN LOGIN</h2>
+
+    <form id="loginForm">
+      <label>ADMIN NAME</label>
+      <input id="adminName" type="text" placeholder="ADMIN-YAHYO" required>
+
+      <label>PASSWORD</label>
+      <input id="adminPassword" type="password" placeholder="Parolni kiriting" required>
+
+      <button type="submit">KIRISH →</button>
+    </form>
+    <p id="loginMessage"></p>
+  </div>
+</div>
+
+<section id="adminPanel" class="admin-panel">
+  <h2>VORTEX ADMIN PANEL</h2>
+  <button id="logoutButton" class="logout">CHIQISH</button>
+
+  <h3>MAHSULOT QO‘SHISH</h3>
+  <form id="productForm">
+    <input id="productName" placeholder="Mahsulot nomi" required>
+    <input id="productPrice" type="number" placeholder="Narxi" required>
+    <input id="productImage" placeholder="Rasm URL manzili">
+    <button type="submit">MAHSULOT QO‘SHISH</button>
+  </form>
+
+  <h3>MAHSULOTLAR</h3>
+  <div id="adminProductList"></div>
+
+  <h3>SHIKOYATLAR</h3>
+  <div id="complaintList"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
